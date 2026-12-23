@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Aryan 👋
 
-<!--
-**aryan-ghogale-01/aryan-ghogale-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science & Engineering Student at Jhulelal Institute of Technology, Nagpur.
 
-Here are some ideas to get you started:
+💻 Passionate about learning programming and building projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills & Technologies
+
+- Java
+- Python
+- C
+- HTML & CSS
+- JavaScript
+- Git & GitHub
+- SQL (Basics)
+
+## 🌱 Currently Learning
+
+- Data Structures & Algorithms
+- Java Development
+- Web Development
+- Software Engineering
+
+## 📌 Projects
+
+- Student Task Tracker – A simple task management web application.
+
+## 🎯 Goals
+
+- Build real-world projects.
+- Improve problem-solving skills.
+- Contribute to open-source projects.
+- Become a skilled software developer.
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/aryan-ghogale-01
+- LinkedIn: Add your LinkedIn profile link here.
+
+---
+
+⭐ Thanks for visiting my profile!
